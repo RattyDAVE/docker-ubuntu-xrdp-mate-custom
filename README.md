@@ -6,7 +6,7 @@ Run the following to get started.
 
 ```
 echo "user:pass:N" > CREATEUSERS.TXT
-docker run --name RattyDAVE20.04 \
+docker run --name RattyDAVE \
            --privileged=true \
            -p 3389:3389 \
            -e TZ="Europe/London" \
@@ -29,10 +29,9 @@ Login using the username `user` and the password `pass`
 
 This image is automatically rebuilt when updates are realeased for Ubuntu.
 
-# Ubuntu 20.04 with XRDP and MATE. (latest)
+# Ubuntu with XRDP and MATE. (latest)
 
 Contents:
-- Ubuntu 20.04
 - Mate Desktop (ubuntu repo)
 - XRDP (built from source)
 - XRPDXORG (built from source)
